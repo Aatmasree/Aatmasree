@@ -1,16 +1,43 @@
-## Hi there 👋
+👋 Hi there! I’m Aatmasree
 
-<!--
-**Aatmasree/Aatmasree** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Welcome to my GitHub profile!
+I’m passionate about learning, building, and exploring new technologies.
+This space is where I share my projects, ideas, and experiments 🚀
 
-Here are some ideas to get you started:
+🌱 What I’m currently learning
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Web Development
+
+JavaScript / TypeScript
+
+Angular / React
+
+API Integration
+
+Data Structures & Algorithms
+
+🔭 What I’m currently working on
+
+Building interactive web apps
+
+Improving my frontend & backend development skills
+
+Exploring open-source contributions
+
+👯 I’m looking to collaborate on
+
+Frontend projects
+
+Angular / React apps
+
+Beginner-friendly open-source repositories
+
+💬 Ask me about
+
+Frontend development
+
+HTML / CSS / JS
+
+Angular basics
+
+Git & GitHub
